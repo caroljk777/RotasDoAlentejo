@@ -1,0 +1,195 @@
+/* cores organizadas(tipo variaveis*/
+
+:root {
+  --verde-escuro: #2f5d3a;
+  --dourado: #b9b36a;
+  --castanho-claro: #b3ae6e;
+  --creme: #f3efe4;
+}
+
+/* geral */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Letra do texto da página toda */
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--creme);
+  color: var(--verde-escuro);
+}
+
+/* Letra dos títulos (h1 e h2) */
+
+h1, h2 {
+  font-family: "Montserrat", sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* cabeçalho*/
+
+#cabecalho {
+  background-color: var(--castanho-claro);
+  padding: 10px 20px;
+}
+
+.menu {    /*colocar bola preta para destacar*/
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.menu a {
+  color: var(--verde-escuro);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.logotipo img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+/*imagem principal*/
+
+#destaque {
+  background-color: #8a8560;
+  background-image: url("imagens/destaque.sobrenos.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.titulo-destaque {
+  color: var(--dourado);
+  font-size: 64px;
+}
+
+.subtitulo-destaque {
+  color: white;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/*A nossa essencia*/
+
+#essencia {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 70px 20px;
+}
+
+.essencia-texto,
+.img2sobrenos {
+  flex: 1;
+}
+
+.titulo-seccao {
+  color: var(--dourado);
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.essencia-texto p {
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.img2sobrenos img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/*o que oferecemos*/
+
+#oferta {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 70px;
+}
+
+.circulos {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin: 40px 0;
+}
+
+.circulos img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: var(--dourado);
+}
+
+.oferta-baixo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.botao {    /*botao feio-mudar*/
+  background-color: var(--verde-escuro);
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+.botao:hover {      
+  background-color: #244a2d;
+}
+
+
+/* rodape */
+
+#rodape {
+  background-color: var(--castanho-claro);
+  height: 60px;
+}
+
+/* telemovel */
+
+@media (max-width: 700px) {
+  #essencia {
+    flex-direction: column;
+  }
+
+  .circulos {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .oferta-baixo {
+    flex-direction: column;
+  }
+
+  .titulo-destaque {
+    font-size: 42px;
+  }
+}
