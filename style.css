@@ -7,6 +7,9 @@
   --creme: #f3efe4;
 }
 
+
+/*-------MENU------*/
+
 /* geral */
 
 * {
@@ -61,6 +64,9 @@ img {
   height: 70px;
   border-radius: 50%;
 }
+
+
+/*---------Página Sobre Nos-------*/
 
 /*imagem principal*/
 
@@ -170,6 +176,136 @@ img {
 #rodape {
   background-color: var(--castanho-claro);
   height: 60px;
+}
+
+/* ---------PÁGINA DE CONTACTOS---------*/
+
+/* Faz a página de contactos ocupar a janela toda */
+.pagina-contactos {
+  min-height: 100vh;       /* 100vh = altura total da janela */
+  display: flex;
+  flex-direction: column;  /* cabeçalho em cima, contactos por baixo */
+}
+
+.pagina-contactos #contactos {
+  flex: 1;                 /* ocupa todo o espaço que sobra */
+}
+
+
+#contactos {
+  display: flex;          /* imagem de um lado, conteúdo do outro */
+  min-height: 525px;
+}
+
+/* Imagem do lado esquerdo */
+.contactos-imagem {
+  flex: 1;                /* ocupa 1 parte */
+  background-color: #6b7a4a;  
+  background-image: url("imagens/contactos.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Lado direito */
+.contactos-direita {
+  flex: 2;                /* ocupa 2 partes (o dobro da imagem) */
+  display: flex;
+  flex-direction: column; /* conteúdo em cima, rodapé em baixo */
+}
+
+.contactos-conteudo {
+  flex: 1;                /* empurra o rodapé para baixo */
+  display: flex;          /* informações e formulário lado a lado */
+  gap: 40px;
+  padding: 40px;
+}
+
+/* Títulos */
+.titulo-contactos {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+/* ---- Coluna das informações ---- */
+.informacoes {
+  flex: 1;
+  padding-right: 40px;
+  border-right: 1px solid var(--verde-escuro); /* linha vertical */
+}
+
+.item-info {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.mapa {
+  width: 180px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 25px;
+}
+
+/* ---- Coluna do formulário ---- */
+.formulario {
+  flex: 1;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--verde-escuro);
+  border-radius: 10px;
+  background-color: transparent;
+  font-family: inherit;   /* usa a mesma letra da página */
+  font-size: 14px;
+  color: var(--verde-escuro);
+}
+
+.formulario textarea {
+  height: 120px;
+  resize: none;           /* tira o canto para esticar */
+}
+
+.botao-enviar {
+  background-color: var(--verde-escuro);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;        /* mostra a mãozinha ao passar o rato */
+}
+
+.botao-enviar:hover {
+  background-color: #244a2d;
+}
+
+
+@media (max-width: 800px) {
+  #contactos {
+    flex-direction: column;
+  }
+
+  .contactos-imagem {
+    min-height: 250px;
+  }
+
+  .contactos-conteudo {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .informacoes {
+    border-right: none;
+    padding-right: 0;
+  }
 }
 
 /* telemovel */

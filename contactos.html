@@ -1,11 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contactos - Rotas do Alentejo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
+
+    <!--cabeçalho (igual as outras paginas)-->
+
+    <header id="cabecalho">
+    <nav class="menu">
+      <a href="index.html">Início</a>
+      <a href="index.html">Experiências</a>
+
+      <a href="index.html" class="logotipo">
+        <img src="imagens/Logo.png" alt="Rotas do Alentejo">
+      </a>
+
+      <a href="sobre.html">Sobre nós</a>
+      <a href="contactos.html">Contactos</a>
+    </nav>
+  </header>
+
+  <body class="pagina-contactos">
+
+  <!--conteudo dos contactos-->
+
+  <main id="contactos">
+
+    <!-- Imagem do lado esquerdo -->
+    <div class="contactos-imagem"></div>
+
+    <!-- Lado direito (informações + formulário + rodapé) -->
+    <div class="contactos-direita">
+
+      <div class="contactos-conteudo">
+
+        <!-- Coluna 1: informações -->
+        <section class="informacoes">
+          <h2 class="titulo-contactos">Informações de contacto</h2>
+
+          <div class="item-info">
+            <span class="icone">📞</span>
+            <p><strong>Telefone:</strong><br>+351 999 888 777</p>
+          </div>
+
+          <div class="item-info">
+            <span class="icone">✉️</span>
+            <p><strong>Email:</strong><br>geral@rotasalentejo.pt</p>
+          </div>
+
+          <div class="item-info">
+            <span class="icone">📍</span>
+            <p><strong>Localização:</strong><br>Região do Alentejo, Portugal</p>
+          </div>
+
+          <div class="item-info">
+            <span class="icone">🕒</span>
+            <p><strong>Horário:</strong><br>Segunda a Sexta, 09h - 18h</p>
+          </div>
+
+          <img class="mapa" src="imagens/mapa.png" alt="Mapa do Alentejo">
+        </section>
+
+        <!-- Coluna 2: formulário -->
+        <section class="formulario">
+          <h2 class="titulo-contactos">Envie-nos uma mensagem</h2>
+
+          <form action="#" method="post">
+            <input type="text" name="nome" placeholder="Nome">
+            <input type="email" name="email" placeholder="Email">
+            <input type="text" name="assunto" placeholder="Assunto">
+            <textarea name="mensagem" placeholder="Mensagem"></textarea>
+            <button type="submit" class="botao-enviar">Enviar</button>
+          </form>
+        </section>
+
+      </div>
+
+      <!-- Rodapé -->
+      <footer id="rodape"></footer>
+
+    </div>
+  </main>
+  
     
 </body>
 </html>
