@@ -57,6 +57,18 @@ img {
   text-decoration: none;
   font-weight: 700;
   font-size: 14px;
+  position: relative;
+}
+.menu a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -12px;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  background-color: var(--verde-escuro);
+  border-radius: 50%;
 }
 
 .logotipo img {
@@ -75,7 +87,7 @@ img {
   background-image: url("imagens/destaque.sobrenos.jpg");
   background-size: cover;
   background-position: center;
-  min-height: 450px;
+  min-height: 70vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -86,12 +98,12 @@ img {
 
 .titulo-destaque {
   color: var(--dourado);
-  font-size: 64px;
+  font-size: 100px;
 }
 
 .subtitulo-destaque {
   color: white;
-  font-size: 16px;
+  font-size: 20px;
   margin-top: 10px;
 }
 
@@ -100,10 +112,10 @@ img {
 #essencia {
   display: flex;
   align-items: center;
-  gap: 50px;
+  gap: 100px;
   max-width: 1000px;
   margin: 0 auto;
-  padding: 70px 20px;
+  padding: 120px 20px 70px;
 }
 
 .essencia-texto,
@@ -326,6 +338,6 @@ img {
   }
 
   .titulo-destaque {
-    font-size: 42px;
+    font-size: 56px;
   }
 }
