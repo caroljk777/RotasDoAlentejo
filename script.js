@@ -10,3 +10,14 @@ links.forEach(function (link) {
     link.setAttribute("aria-current", "page");
   }
 });
+
+/*------ Menu ganha cor quando fazemos scroll -----*/
+const cabecalho = document.getElementById("cabecalho");
+
+window.addEventListener("scroll", function () {
+  if (window.scrollY > 50) {
+    cabecalho.classList.add("com-fundo");
+  } else {
+    cabecalho.classList.remove("com-fundo");
+  }
+});

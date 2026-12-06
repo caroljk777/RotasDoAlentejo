@@ -1,3 +1,17 @@
+/*ANIMAÇÃO DE APARECIMENTO*/
+
+/*Definimos a animação: de onde parte e onde chega */
+@keyframes aparecer {
+  from {
+    opacity: 0;                    /* invisível */
+    transform: translateY(30px);   /* 30px mais abaixo */
+  }
+  to {
+    opacity: 1;                    /* visível */
+    transform: translateY(0);      /* na posição normal */
+  }
+}
+
 /* cores organizadas(tipo variaveis*/
 
 :root {
@@ -77,6 +91,66 @@ img {
   border-radius: 50%;
 }
 
+/*---------Página Inicial---------*/
+
+
+/* Menu fixo no topo e transparente (só nesta página) */
+.pagina-inicio #cabecalho {
+  position: fixed;          /* fica sempre no topo, mesmo ao descer */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: transparent;
+  z-index: 10;              /* fica por cima da imagem */
+  transition: background-color 0.3s;  /* a cor aparece suavemente */
+}
+
+/* Quando descemos, o JavaScript põe esta classe e o menu ganha cor */
+.pagina-inicio #cabecalho.com-fundo {
+  background-color: var(--castanho-claro);
+}
+
+/* Imagem grande que ocupa o ecrã todo */
+#inicio-destaque {
+  min-height: 100vh;
+  background-color: #a8b27a;   /* cor de reserva */
+  background-image: url("imagens/inicio.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;          /* para posicionar o "arrasta para baixo" */
+  display: flex;
+  align-items: center;         /* centra o título na vertical */
+  padding: 0 8% 12vh;
+}
+
+.titulo-inicio {
+  color: var(--dourado);
+  font-weight: 700;
+  font-size: 6.6vw;
+  max-width: none;
+  line-height: 1.15;
+  animation: aparecer 1.2s ease-out;
+}
+
+.aviso-scroll {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Secção de baixo */
+#experiencias {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 100px 20px;
+  min-height: 60vh;
+}
+
+
 
 /*---------Página Sobre Nos-------*/
 
@@ -99,12 +173,14 @@ img {
 .titulo-destaque {
   color: var(--dourado);
   font-size: 100px;
+  animation: aparecer 1.2s ease-out;
 }
 
 .subtitulo-destaque {
   color: white;
   font-size: 20px;
   margin-top: 10px;
+  animation: aparecer 1.2s ease-out 0.4s backwards;
 }
 
 /*A nossa essencia*/
@@ -254,7 +330,7 @@ img {
 }
 
 .mapa {
-  width: 180px;
+  width: 250px;
   background-color: white;
   border-radius: 10px;
   padding: 10px;
@@ -299,6 +375,18 @@ img {
   background-color: #244a2d;
 }
 
+/* Telemóvel */
+
+@media (max-width: 700px) {
+
+  #inicio-destaque {
+    padding: 0 6% 20vh;
+  }
+  .titulo-inicio {
+    font-size: 12vw;
+    line-height: 1.2;
+  }
+}
 
 @media (max-width: 800px) {
   #contactos {
@@ -320,8 +408,6 @@ img {
   }
 }
 
-/* telemovel */
-
 @media (max-width: 700px) {
   #essencia {
     flex-direction: column;
@@ -338,6 +424,6 @@ img {
   }
 
   .titulo-destaque {
-    font-size: 56px;
+    font-size: 14vw;
   }
 }
