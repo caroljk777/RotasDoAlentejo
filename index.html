@@ -9,6 +9,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
 
+    <!-- BS: Bootstrap local, antes do vosso CSS -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="pagina-inicio">
@@ -42,13 +44,95 @@
 
   <section id="experiencias">
     <h2 class="titulo-seccao">Experiências</h2>
-    <p>Aqui vão as tuas experiências.</p>
+
+    <!-- BS: container para centrar e dar margens -->
+    <div class="container py-4">
+
+      <!-- NATUREZA -->
+      <h3 class="mb-3">A natureza</h3>
+      <!-- BS: grelha: 1 coluna (telemóvel), 2 (médio), 3 (largo) -->
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5">
+        <div class="col">
+          <div class="card h-100">
+            <img src="imagens/alentejo.png" class="card-img-top" alt="Céu estrelado sobre o Alqueva">
+            <div class="card-body">
+              <h4 class="card-title">Observação de Estrelas no Alqueva</h4>
+              <p class="card-text">Uma noite sob um dos céus mais escuros da Europa.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="imagens/alentejo.png" class="card-img-top" alt="Trilho na Serra de São Mamede">
+            <div class="card-body">
+              <h4 class="card-title">Trilhos da Serra de São Mamede</h4>
+              <p class="card-text">Caminhadas entre sobreiros e miradouros.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CULTURA -->
+      <h3 class="mb-3">A cultura</h3>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5">
+        <div class="col">
+          <div class="card h-100">
+            <img src="imagens/cultura.png" class="card-img-top" alt="Oficina de olaria">
+            <div class="card-body">
+              <h4 class="card-title">Oficina de Olaria em São Pedro do Corval</h4>
+              <p class="card-text">Moldar o barro à roda com um oleiro local.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="imagens/cultura.png" class="card-img-top" alt="Muralhas de uma vila medieval">
+            <div class="card-body">
+              <h4 class="card-title">Visita Guiada às Vilas Medievais</h4>
+              <p class="card-text">Castelos e ruelas brancas com guia local.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GASTRONOMIA -->
+      <h3 class="mb-3">A gastronomia</h3>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5">
+        <div class="col">
+          <div class="card h-100">
+            <img src="imagens/gastronimia.jpg" class="card-img-top" alt="Vinho e azeite numa prova">
+            <div class="card-body">
+              <h4 class="card-title">Prova de Vinhos e Azeites na Tulha</h4>
+              <p class="card-text">Prova guiada com pão e queijo da região.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="imagens/gastronimia.jpg" class="card-img-top" alt="Prato tradicional alentejano">
+            <div class="card-body">
+              <h4 class="card-title">Rota dos Sabores Tradicionais</h4>
+              <p class="card-text">Percurso por produtores e tascas locais.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BS: informação adicional (oculta no início) -->
+      <div class="text-center">
+        <button id="botao-info" class="btn btn-success" type="button">Mostrar informação</button>
+        <div id="nota-info" class="mt-3 p-3 border rounded bg-white" hidden>
+          Recomendações: leve água, chapéu e calçado confortável, e respeite os caminhos e a propriedade privada.
+        </div>
+      </div>
+
+    </div>
   </section>
 
   <!--RODAPÉ-->
   <footer id="rodape"></footer>
 
+  <script src="bootstrap/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
-</body>
 </body>
 </html>
