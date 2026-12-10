@@ -21,3 +21,32 @@ window.addEventListener("scroll", function () {
     cabecalho.classList.remove("com-fundo");
   }
 });
+
+/*------ Mostrar e esconder informacao -----*/
+let botao = document.getElementById("botao-info");
+let caixa = document.getElementById("nota-info");
+
+if (botao) {
+  botao.onclick = function () {
+    if (caixa.hidden == true) {
+      caixa.hidden = false;
+      botao.textContent = "Ocultar informação";
+    } else {
+      caixa.hidden = true;
+      botao.textContent = "Mostrar informação";
+    }
+  };
+}
+
+/*------ Formulario de contactos -----*/
+let formulario = document.getElementById("form-contacto");
+let aviso = document.getElementById("mensagem-form");
+
+if (formulario) {
+  formulario.onsubmit = function (evento) {
+    evento.preventDefault();   // a pagina nao recarrega
+    aviso.textContent = "Demonstração concluída. A mensagem não foi enviada.";
+    aviso.hidden = false;
+    formulario.reset();
+  };
+}

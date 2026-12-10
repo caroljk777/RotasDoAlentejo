@@ -1,80 +1,83 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre nós - Rotas do Alentejo</title>
+    <title>Sobre nós - Rora do Alentejo</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
 
+    <!-- Bootstrap (antes do style.css) -->
     <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
+
     <!--menu-->
+
     <header id="cabecalho">
-        <nav class="menu navbar navbar-expand-md">
-            <div class="container">
-                <a href="index.html" class="logotipo navbar-brand">
-                    <img src="imagens/Logo.png" alt="Rotas do Alentejo">
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir ou fechar o menu">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
-                    <div class="navbar-nav text-center">
-                        <a class="nav-link" href="index.html">Início</a>
-                        <a class="nav-link" href="index.html#experiencias">Experiências</a>
-                        <a class="nav-link" href="sobre.html">Sobre nós</a>
-                        <a class="nav-link" href="contactos.html">Contactos</a>
-                    </div>
-                </div>
-            </div>
+         <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="index.html#experiencias">Experiências</a>
+
+            <a href="index.html" class="logotipo">
+             <img src="imagens/Logo.png" alt="Rotas do Alentejo">
+            </a>
+            
+            <a href="sobre.html">Sobre nós</a>
+            <a href="contactos.html">Contactos</a>
         </nav>
-    </header>
 
-    <!--Imagem principal-->
-    <section id="destaque">
-        <h1 class="titulo-destaque">Sobre nós</h1>
-        <p class="subtitulo-destaque">A essência da nossa terra em cada caminho.</p>
-    </section>
+  </header>
 
-    <!--a nossa essencia-->
-    <section id="essencia">
-        <div class="essencia-texto">
-            <h2 class="titulo-seccao">A nossa essência</h2>
-            <p>As Rotas do Alentejo nasceram da paixão pelas paisagens vastas, pela tradição genuína e pela tranquilidade única da nossa terra. Acreditamos que a melhor forma de conhecer o Alentejo é sem pressa, percorrendo os seus caminhos, ouvindo os seus sons e vivendo as suas histórias.</p>
-        </div>
+  <!--Imagem principal-->
 
-        <div class="img2sobrenos">
-            <img src="imagens/palha.jpg" class="img-fluid" alt="Rolo de palha no campo">
-        </div>
-    </section>
+  <section id="destaque">
+    <h1 class="titulo-destaque">Sobre nós</h1>
+    <p class="subtitulo-destaque">A essência da nossa terra em cada caminho.</p>
+  </section>
 
-    <!--o que oferecemos-->
-    <section id="oferta">
-        <h2 class="titulo-oferta">O Que Oferecemos</h2>
+  <!--a nossa essencia-->
 
-        <div class="circulos">
-            <img src="imagens/alentejo.png" alt="Paisagem do Alentejo">
-            <img src="imagens/cultura.png" alt="Tradições locais">
-            <img src="imagens/gastronimia.jpg" alt="Gastronomia">
-        </div>
+  <section id="essencia">
+    <div class="essencia-texto">
+      <h2 class="titulo-seccao">A nossa essência</h2>
+      <p>O Rotas pelo Alentejo nasceu da paixão pelas paisagens vastas, pela tradição genuína e pela tranquilidade única da nossa terra. Acreditamos que a melhor forma de conhecer o Alentejo é sem pressa — percorrendo os seus caminhos, ouvindo os seus sons e vivendo as suas histórias.</p>
+    </div>
 
-        <div class="oferta-baixo">
-            <a href="index.html#experiencias" class="botao btn btn-success">Descubra mais as nossas Experiências</a>
-        </div>
-    </section>
+    <div class="img2sobrenos">
+      <img src="imagens/palha.jpg" alt="Rolo de palha no campo">
+    </div>
+  </section>
 
-    <!--rodape-->
-    <footer id="rodape" class="py-3 text-center">
-        <p class="mb-0">&copy; 2026 Rotas do Alentejo</p>
-    </footer>
+  <!--o que oferecemos-->
 
-    <script src="bootstrap/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+  <section id="oferta">
+    <h2 class="titulo-oferta">O Que Oferecemos</h2>
+
+    <!--colocar imagens-->
+
+    <div class="circulos">
+      <img src="imagens/" alt="Paisagem do Alentejo">
+      <img src="imagens/" alt="Tradições locais">
+      <img src="imagens/" alt="Gastronomia">
+    </div>
+
+    <div class="oferta-baixo">
+      <a href="index.html#experiencias" class="botao btn btn-success">Descubra mais as nossas Experiências</a>
+    </div>
+  </section>
+
+  <!--rodape-->
+
+  <footer id="rodape"></footer>  <!--adicionar rodape-->
+
+      <script src="bootstrap/bootstrap.bundle.min.js"></script>
+      <script src="script.js"></script>
+</body>
 </body>
 </html>

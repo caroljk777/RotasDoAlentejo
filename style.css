@@ -427,3 +427,21 @@ img {
     font-size: 14vw;
   }
 }
+
+
+/* ---------- Bootstrap (novo) ---------- */
+
+/* imagens dos cartoes com a mesma altura */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* transicao nos cartoes */
+.card {
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
