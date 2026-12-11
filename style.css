@@ -144,7 +144,7 @@ img {
 
 /* Secção de baixo */
 #experiencias {
-  max-width: 1000px;
+  max-width: 1020px;
   margin: 0 auto;
   padding: 100px 20px;
   min-height: 60vh;
@@ -431,17 +431,13 @@ img {
 
 /* ---------- Bootstrap (novo) ---------- */
 
-/* imagens dos cartoes com a mesma altura */
-.card-img-top {
-  height: 220px;
-  object-fit: cover;
+/* texto e espaco dos cartoes maiores */
+.card-body {
+  padding: 25px;
 }
-
-/* transicao nos cartoes */
-.card {
-  transition: transform 0.25s, box-shadow 0.25s;
+.card-title {
+  font-size: 22px;
 }
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+.card-text {
+  font-size: 16px;
 }
