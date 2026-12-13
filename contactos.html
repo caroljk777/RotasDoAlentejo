@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,18 +20,27 @@
     <!--cabeçalho (igual as outras paginas)-->
 
     <header id="cabecalho">
-    <nav class="menu">
-      <a href="index.html">Início</a>
-      <a href="index.html#experiencias">Experiências</a>
-
-      <a href="index.html" class="logotipo">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand logotipo" href="index.html">
         <img src="imagens/Logo.png" alt="Rotas do Alentejo">
       </a>
 
-      <a href="sobre.html">Sobre nós</a>
-      <a href="contactos.html">Contactos</a>
-    </nav>
-  </header>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+        <ul class="navbar-nav gap-lg-4 text-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#experiencias">Experiências</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre Nós</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
 
   <body class="pagina-contactos">
 
@@ -105,7 +114,17 @@
   </main>
 
    <!-- Rodapé-->
-  <footer id="rodape"></footer> 
+<footer id="rodape">
+  <div class="container py-3 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+    <p class="mb-0 fw-bold">Rotas do Alentejo &copy; 2026</p>
+    <nav class="d-flex gap-3">
+      <a href="index.html">Início</a>
+      <a href="index.html#experiencias">Experiências</a>
+      <a href="sobre.html">Sobre Nós</a>
+      <a href="contactos.html">Contactos</a>
+    </nav>
+  </div>
+</footer>
   
       <script src="bootstrap/bootstrap.bundle.min.js"></script>
       <script src="script.js"></script>

@@ -18,20 +18,28 @@
 
     <!--cabeçalho-->
 
+<header id="cabecalho">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand logotipo" href="index.html">
+        <img src="imagens/Logo.png" alt="Rotas do Alentejo">
+      </a>
 
-    <header id="cabecalho">
-        <nav class="menu">
-            <a href="index.html">Início</a>
-            <a href="index.html#experiencias">Experiências</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-            <a href="index.html" class="logotipo">
-                <img src="imagens/Logo.png" alt="Rotas do Alentejo">
-             </a>
-
-            <a href="sobre.html">Sobre Nós</a>
-            <a href="contactos.html">Contactos</a>
-        </nav>  
-    </header>
+      <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+        <ul class="navbar-nav gap-lg-4 text-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#experiencias">Experiências</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre Nós</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
 
     <!--imagem principal-->
 
@@ -49,7 +57,7 @@
 
       <!-- NATUREZA -->
       <h3 class="mb-3">A natureza</h3>
-      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 justify-content-between g-4 mb-5">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5">
         <div class="col">
           <div class="card h-100">
             <img src="imagens/alentejo.png" class="card-img-top" alt="Céu estrelado sobre o Alqueva">
@@ -128,7 +136,17 @@
   </section>
 
   <!--RODAPÉ-->
-  <footer id="rodape"></footer>
+<footer id="rodape">
+  <div class="container py-3 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+    <p class="mb-0 fw-bold">Rotas do Alentejo &copy; 2026</p>
+    <nav class="d-flex gap-3">
+      <a href="index.html">Início</a>
+      <a href="index.html#experiencias">Experiências</a>
+      <a href="sobre.html">Sobre Nós</a>
+      <a href="contactos.html">Contactos</a>
+    </nav>
+  </div>
+</footer>
 
   <script src="bootstrap/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>

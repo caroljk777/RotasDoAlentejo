@@ -58,26 +58,18 @@ img {
   padding: 10px 20px;
 }
 
-.menu {    /*colocar bola preta para destacar*/
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-.menu a {
+#cabecalho .nav-link {
   color: var(--verde-escuro);
-  text-decoration: none;
   font-weight: 700;
   font-size: 14px;
   position: relative;
 }
-.menu a[aria-current="page"]::after {
+
+#cabecalho .nav-link[aria-current="page"]::after {
   content: "";
   position: absolute;
   left: 50%;
-  bottom: -12px;
+  bottom: -4px;
   transform: translateX(-50%);
   width: 6px;
   height: 6px;
@@ -263,7 +255,14 @@ img {
 
 #rodape {
   background-color: var(--castanho-claro);
-  height: 60px;
+  color: var(--verde-escuro);
+  font-size: 14px;
+}
+
+#rodape a {
+  color: var(--verde-escuro);
+  text-decoration: none;
+  font-weight: 700;
 }
 
 /* ---------PÁGINA DE CONTACTOS---------*/
@@ -375,6 +374,30 @@ img {
   background-color: #244a2d;
 }
 
+
+.botao,
+.botao-enviar {
+  transition: background-color 0.3s ease;
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Fundo do menu quando abre no telemóvel na página inicial */
+@media (max-width: 991px) {
+  .pagina-inicio #cabecalho .navbar-collapse {
+    background-color: var(--castanho-claro);
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+}
+
 /* Telemóvel */
 
 @media (max-width: 700px) {
@@ -427,9 +450,6 @@ img {
     font-size: 14vw;
   }
 }
-
-
-/* ---------- Bootstrap (novo) ---------- */
 
 /* texto e espaco dos cartoes maiores */
 .card-body {
