@@ -63,6 +63,7 @@ img {
   font-weight: 700;
   font-size: 14px;
   position: relative;
+  display: inline-block;
 }
 
 #cabecalho .nav-link[aria-current="page"]::after {
